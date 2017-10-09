@@ -6,4 +6,4 @@
 
 > Is the configuration file mandatory ?
 
-**Nope, everything in the config file can be passed as a command line option, you can use it to create several profiles or if you do not want to copy multiple times the same options.
+**Nope, everything in the config file can be passed as a command line option, you can use it to create several profiles or if you do not want to copy multiple times the same options.**
